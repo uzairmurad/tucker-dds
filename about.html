@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About Dr. Tucker | Robert L. Tucker, DDS, Hot Springs</title>
+  <meta name="description" content="Dr. Robert L. Tucker has practiced dentistry since 1983. Meet the team at the funnest dental office in Hot Springs, Arkansas." />
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito+Sans:wght@400;700&display=swap" />
+  <link rel="stylesheet" href="src/output.css" />
+</head>
+<body>
+
+  <!-- ===== Top bar ===== -->
+  <div class="hidden bg-ink text-base text-white lg:block">
+    <div class="wrap flex items-center justify-between py-2">
+      <a class="flex items-center gap-2 hover:text-mint-bright" href="https://www.google.com/maps/dir/?api=1&destination=105+Ridgeway+St+Hot+Springs+AR+71901" target="_blank" rel="noopener"><svg class="size-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 105 Ridgeway St, Hot Springs, AR 71901</a>
+      <span class="flex items-center gap-2"><svg class="size-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> <span data-today>Mon to Wed 8 to 5, Thu 8 to 12</span></span>
+      <span class="flex items-center gap-6">
+        <a class="flex items-center gap-2 hover:text-mint-bright" href="https://www.ident.ws/template_include/pi_login.jsp?site=13740&amp;practiceId=28649&amp;page=Patient+Information" target="_blank" rel="noopener"><svg class="size-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg> Patient login</a>
+        <a class="flex items-center gap-2 hover:text-mint-bright" href="https://www.facebook.com/rtuckerdds/" target="_blank" rel="noopener"><svg class="size-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1 0-2 2-2h1.5V2.1C17.2 2.1 15.900 2 14.600 2 11.900 2 10 3.700 10 6.700v2.800H7v4h3V22h4z"/></svg> Facebook</a>
+      </span>
+    </div>
+  </div>
+
+  <!-- ===== Header ===== -->
+  <header id="site-header" class="sticky top-0 z-50 bg-white shadow-ink/10 transition-shadow duration-300">
+    <div class="wrap flex items-center justify-between gap-4 py-2">
+      <a href="index.html" class="shrink-0"><img src="images/logo.png" alt="Robert L. Tucker Family Dentistry, home" width="300" height="158" class="h-[68px] w-auto lg:h-20" /></a>
+      <nav class="hidden items-center gap-8 lg:flex" aria-label="Main"><a class="nav-link" href="index.html">Home</a><a class="nav-link" href="about.html" aria-current="page">About</a><a class="nav-link" href="services.html">Services</a><a class="nav-link" href="appointment.html">Appointments</a><a class="nav-link" href="contact.html">Contact</a></nav>
+      <div class="flex items-center gap-2 sm:gap-3">
+        <a href="tel:+15016241472" class="btn btn-blue !px-4 sm:!px-6" aria-label="Call 501-624-1472"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span class="hidden sm:inline">501-624-1472</span></a>
+        <button id="menu-btn" type="button" class="grid size-12 place-items-center rounded-full bg-dental-tint text-ink lg:hidden" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu"><svg class="size-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      </div>
+    </div>
+    <nav id="mobile-menu" hidden class="absolute inset-x-0 top-full border-t border-dental-tint bg-white p-4 shadow-xl lg:hidden" aria-label="Mobile">
+      <a class="block rounded-xl px-4 py-3 font-display text-xl text-ink aria-[current]:bg-dental-tint" href="index.html">Home</a><a class="block rounded-xl px-4 py-3 font-display text-xl text-ink aria-[current]:bg-dental-tint" href="about.html" aria-current="page">About</a><a class="block rounded-xl px-4 py-3 font-display text-xl text-ink aria-[current]:bg-dental-tint" href="services.html">Services</a><a class="block rounded-xl px-4 py-3 font-display text-xl text-ink aria-[current]:bg-dental-tint" href="appointment.html">Appointments</a><a class="block rounded-xl px-4 py-3 font-display text-xl text-ink aria-[current]:bg-dental-tint" href="contact.html">Contact</a>
+      <a class="block px-4 py-3 text-ink" href="https://www.ident.ws/template_include/pi_login.jsp?site=13740&amp;practiceId=28649&amp;page=Patient+Information" target="_blank" rel="noopener">Patient login</a>
+      <a class="btn btn-mint mt-2 w-full" href="appointment.html">Request an appointment</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="relative overflow-hidden bg-dental-blue text-white">
+      <svg class="smile-draw pointer-events-none absolute -bottom-20 -left-16 w-[34rem] text-dental-navy/50" viewBox="0 0 600 210" fill="none" stroke="currentColor" stroke-linecap="round" aria-hidden="true"><path pathLength="1" stroke-width="20" d="M20 40c150 90 360 85 530-20"/><path pathLength="1" stroke-width="14" d="M70 68c40 160 330 180 470-40"/><path pathLength="1" stroke-width="14" d="M528 8c28-4 46 8 50 30"/></svg>
+      <div class="wrap relative grid items-center gap-10 py-14 lg:grid-cols-2 lg:py-20">
+        <div><h1 class="!text-white" data-split>Good teeth, good company, good music</h1><p class="lead text-white">There are over 40 dentists in our area. Actually enjoying your dental appointments; that is the difference we have to offer.</p></div>
+        <img src="images/team-sign.jpg" alt="Dr. Tucker and three team members beside the office sign" width="682" height="296" class="photo aspect-[2/1] border-8 border-white shadow-2xl shadow-ink/30 object-center" />
+      </div>
+    </section>
+    <section class="section">
+      <div class="wrap grid items-start gap-12 lg:grid-cols-[320px_1fr] lg:gap-20">
+        <figure class="snap w-56 -rotate-3" data-reveal="pop"><img src="images/dr-tucker.jpg" alt="Dr. Robert L. Tucker" width="146" height="152" loading=lazy class="w-full" /><figcaption class="pt-3 text-xl">Dr. Robert L. Tucker</figcaption></figure>
+        <div data-reveal="up">
+          <h2>About Dr. Tucker</h2>
+          <div class="mt-6 max-w-[65ch] space-y-4 text-lg">
+            <p>Dr. Tucker started practicing dentistry in 1983. He built his new office and moved in March of 2005. He is one of the only general dentists in our area that will perform extractions.</p>
+            <p>He has patients and employees that have been with him since he started, and he will always tell you the choices you have when it comes to your teeth. Whether you like what he has to say or not, honesty is the best policy, and we can help you make wise decisions about what is best for your dental health.</p>
+          </div>
+          <a class="btn btn-blue mt-8" href="appointment.html">Request an appointment <svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section overflow-hidden bg-dental-navy text-white">
+      <div class="wrap grid items-center gap-16 *:min-w-0 lg:grid-cols-2">
+        <div data-reveal="up">
+          <h2 class="!text-white">Yes, we understand mumbling</h2>
+          <p class="lead text-white">At our office you will find a relaxed, laid back atmosphere that enables most people to relax and forget they are at the dreaded dentist. We play classic rock trivia, and even involve our patients. We laugh a lot.</p>
+          <p class="mt-4 max-w-[60ch]">We truly are the funnest dental office in Hot Springs. The photos here are from our Facebook page.</p>
+          <a class="btn btn-mint mt-8" href="https://www.facebook.com/rtuckerdds/" target="_blank" rel="noopener"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1 0-2 2-2h1.5V2.1C17.2 2.1 15.900 2 14.600 2 11.900 2 10 3.700 10 6.700v2.800H7v4h3V22h4z"/></svg> Follow along on Facebook</a>
+        </div>
+          <div class="relative mx-auto w-full max-w-xl">
+            <figure class="snap -rotate-2" data-reveal="pop"><img src="images/fb-race-day.jpg" alt="Team members in bright jockey silks and goggles" width="568" height="333" loading=lazy class="w-full" /><figcaption class="pt-2.5">Race day silks at the office</figcaption></figure>
+            <div class="mt-3 flex justify-center gap-2 sm:gap-5">
+              <figure class="snap min-w-0 flex-1 rotate-3 sm:max-w-36" data-reveal="pop" style="--d:120ms"><img src="images/fb-candy-costumes.jpg" alt="Four team members dressed as colorful candies" width="204" height="204" loading=lazy class="w-full" /><figcaption class="pt-2">Candy crew</figcaption></figure>
+              <figure class="snap min-w-0 flex-1 -rotate-3 sm:max-w-36" data-reveal="pop" style="--d:240ms"><img src="images/fb-horse-mask.jpg" alt="The team in jockey silks around someone in a horse mask" width="204" height="204" loading=lazy class="w-full" /><figcaption class="pt-2">Horsing around</figcaption></figure>
+              <figure class="snap min-w-0 flex-1 rotate-2 sm:max-w-36" data-reveal="pop" style="--d:360ms"><img src="images/fb-christmas.jpg" alt="Four team members in Christmas sweaters and hats" width="204" height="204" loading=lazy class="w-full" /><figcaption class="pt-2">Christmas</figcaption></figure>
+            </div>
+          </div>
+      </div>
+    </section>
+
+    <section class="pt-20 lg:pt-28">
+      <div class="wrap">
+        <h2>Take a look around</h2>
+        <div class="mt-10 grid gap-6 md:grid-cols-2">
+          <figure data-reveal="up" style="--d:0ms"><div class="overflow-hidden rounded-3xl"><img src="images/front-desk.jpg" alt="Team member at the front desk" width="682" height="296" loading=lazy class="aspect-[682/296] w-full object-cover transition duration-700 hover:scale-105" /></div><figcaption class="mt-3 font-bold text-ink">The front desk</figcaption></figure><figure data-reveal="up" style="--d:120ms"><div class="overflow-hidden rounded-3xl"><img src="images/treatment-room.jpg" alt="Team member standing in a treatment room" width="682" height="296" loading=lazy class="aspect-[682/296] w-full object-cover transition duration-700 hover:scale-105" /></div><figcaption class="mt-3 font-bold text-ink">A treatment room</figcaption></figure><figure data-reveal="up" style="--d:0ms"><div class="overflow-hidden rounded-3xl"><img src="images/panoramic-xray.jpg" alt="Team member taking a panoramic X-ray" width="682" height="296" loading=lazy class="aspect-[682/296] w-full object-cover transition duration-700 hover:scale-105" /></div><figcaption class="mt-3 font-bold text-ink">Our panoramic X-ray machine</figcaption></figure><figure data-reveal="up" style="--d:120ms"><div class="overflow-hidden rounded-3xl"><img src="images/team-door.jpg" alt="Dr. Tucker and the team at the front door" width="682" height="296" loading=lazy class="aspect-[682/296] w-full object-cover transition duration-700 hover:scale-105" /></div><figcaption class="mt-3 font-bold text-ink">The front door at 105 Ridgeway</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Call to action: the team leaning on the band ===== -->
+    <section class="pt-20 lg:pt-28">
+      <div class="wrap flex justify-center"><img src="images/team-cutout.png" alt="Dr. Tucker and three team members, arms folded, smiling" width="468" height="134" loading=lazy class="w-full max-w-[468px]" /></div>
+      <div class="bg-mint-bright py-14 text-center lg:py-16">
+        <div class="wrap">
+          <h2 class="mx-auto max-w-3xl">Come see why we're the funnest dental office in Hot Springs</h2>
+          <div class="mt-8 flex flex-wrap justify-center gap-4">
+            <a class="btn bg-ink text-white hover:bg-dental-navy" href="appointment.html"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg> Request an appointment</a>
+            <a class="btn btn-line text-ink" href="tel:+15016241472"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> 501-624-1472</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="bg-ink text-white/85">
+    <div class="wrap grid gap-12 py-16 sm:grid-cols-2 lg:grid-cols-[1.3fr_.8fr_1.2fr_1.2fr]">
+      <div>
+        <img src="images/logo.png" alt="Robert L. Tucker Family Dentistry" width="300" height="158" loading=lazy class="w-52" />
+        <p class="mt-5 max-w-xs">The funnest dental office in Hot Springs, Arkansas.</p>
+      </div>
+      <div><h3 class="mb-3 !text-white">Pages</h3><ul><li><a class="inline-block py-1 hover:text-mint-bright" href="index.html">Home</a></li><li><a class="inline-block py-1 hover:text-mint-bright" href="about.html">About</a></li><li><a class="inline-block py-1 hover:text-mint-bright" href="services.html">Services</a></li><li><a class="inline-block py-1 hover:text-mint-bright" href="appointment.html">Appointments</a></li><li><a class="inline-block py-1 hover:text-mint-bright" href="contact.html">Contact</a></li></ul></div>
+      <div><h3 class="mb-3 !text-white">Office hours</h3>
+        <dl class="space-y-1"><div data-hours-day="Monday Tuesday Wednesday" class="flex flex-wrap justify-between gap-x-4 rounded-lg px-3 py-1.5 -mx-3"><dt>Mon to Wed</dt><dd class="font-bold">8 AM to 5 PM</dd></div><div data-hours-day="Thursday" class="flex flex-wrap justify-between gap-x-4 rounded-lg px-3 py-1.5 -mx-3"><dt>Thursday</dt><dd class="font-bold">8 AM to 12 PM</dd></div><div data-hours-day="Friday Saturday Sunday" class="flex flex-wrap justify-between gap-x-4 rounded-lg px-3 py-1.5 -mx-3"><dt>Fri to Sun</dt><dd class="font-bold">Closed</dd></div></dl></div>
+      <div><h3 class="mb-3 !text-white">Find us</h3>
+        <p><a class="hover:text-mint-bright" href="https://www.google.com/maps/dir/?api=1&destination=105+Ridgeway+St+Hot+Springs+AR+71901" target="_blank" rel="noopener">105 Ridgeway St<br />Hot Springs, AR 71901</a></p>
+        <p class="mt-3"><a class="inline-block py-1 hover:text-mint-bright" href="tel:+15016241472">501-624-1472</a><br />
+        <a class="inline-block py-1 hover:text-mint-bright" href="mailto:rtuckerdentistry@gmail.com">rtuckerdentistry@gmail.com</a><br />
+        <a class="inline-block py-1 hover:text-mint-bright" href="https://www.facebook.com/rtuckerdds/" target="_blank" rel="noopener">Follow us on Facebook</a></p></div>
+    </div>
+    <div class="border-t border-white/15"><p class="wrap py-5 text-base">© <span data-year>2026</span> Robert L. Tucker, DDS, Family Dentistry</p></div>
+  </footer>
+
+  <button id="to-top" type="button" aria-label="Back to top" class="invisible fixed bottom-5 right-5 z-40 grid size-12 place-items-center rounded-full bg-aqua text-ink opacity-0 shadow-lg transition-all duration-300 hover:-translate-y-1"><svg class="size-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg></button>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+@source "../*.html";
+@source "../js/*.js";
+
+/* ================= Brand theme: clean dental blue, white and mint ================= */
+@theme {
+  --font-sans: "Nunito Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fredoka", "Nunito Sans", ui-sans-serif, system-ui, sans-serif;
+
+  --color-dental-tint: #eaf5fd;
+  --color-dental-blue: #0c69b4;
+  --color-dental-navy: #0a457c;
+  --color-mint-bright: #5fe3cb;
+  --color-mint-deep: #0b7567;
+  --color-aqua: #bfe6fb;
+  --color-ink: #0b2c4d;
+  --color-ink-soft: #48617a;
+
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-marquee: marquee 32s linear infinite;
+  --animate-wiggle: wiggle 5s ease-in-out infinite;
+
+  @keyframes float {
+    50% { transform: translateY(-12px); }
+  }
+  @keyframes marquee {
+    to { transform: translateX(-50%); }
+  }
+  @keyframes wiggle {
+    0%, 80%, 100% { rotate: -4deg; }
+    85%, 95% { rotate: 3deg; }
+    90% { rotate: -6deg; }
+  }
+}
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 110px; }
+  body { @apply bg-white font-sans text-[17px] leading-relaxed text-ink-soft antialiased; overflow-x: clip; }
+  h1, h2, h3 { @apply font-display font-semibold text-ink; text-wrap: balance; }
+  h1 { @apply text-[2.6rem] leading-[1.04] sm:text-6xl lg:text-[4.1rem]; }
+  h2 { @apply text-4xl leading-[1.08] sm:text-5xl; }
+  h3 { @apply text-xl leading-snug; }
+  :focus-visible { outline: 3px solid #f59e0b; outline-offset: 3px; }
+  ::selection { @apply bg-mint-bright text-ink; }
+}
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-7xl px-5 sm:px-8; }
+  .section { @apply py-20 lg:py-28; }
+  .lead { @apply mt-5 max-w-[60ch] text-lg; }
+
+  .btn {
+    @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-7 py-3 font-display text-lg font-medium transition duration-300 hover:-translate-y-0.5 active:translate-y-0;
+  }
+  .btn-mint { @apply bg-mint-bright text-ink hover:bg-white hover:shadow-lg; }
+  .btn-blue { @apply bg-dental-blue text-white hover:bg-dental-navy; }
+  .btn-line { @apply border-2 border-current hover:bg-white/10; }
+  .text-link { @apply font-bold text-dental-blue underline decoration-2 underline-offset-4 hover:text-mint-deep; }
+
+  .nav-link { @apply relative py-2 font-display text-lg text-ink transition-colors hover:text-dental-blue; }
+  /* the logo's smile, as the menu underline */
+  .nav-link::after {
+    content: "";
+    @apply absolute inset-x-0 -bottom-1 h-2.5 rounded-b-full border-b-[3px] border-mint-bright opacity-0 transition duration-300;
+    transform: scaleX(0.3);
+  }
+  .nav-link:hover::after, .nav-link[aria-current]::after { opacity: 1; transform: none; }
+
+  .photo { @apply w-full rounded-3xl object-cover; }
+  .snap { @apply bg-white p-2.5 pb-3 text-center font-display text-base leading-tight text-ink shadow-xl shadow-ink/20 transition duration-500 hover:z-10 hover:scale-105 hover:rotate-0; }
+
+  .field { @apply min-h-12 w-full rounded-xl border-2 border-dental-blue/25 bg-white px-4 py-2.5 text-base text-ink outline-none transition placeholder:text-ink-soft/70 focus:border-dental-blue focus:ring-4 focus:ring-dental-tint; }
+  .label { @apply mb-1.5 block font-bold text-ink; }
+
+  .day-chip { @apply flex min-w-18 flex-1 flex-col items-center rounded-2xl border-2 border-dental-blue/25 bg-white px-3 py-2 text-sm leading-tight text-ink transition hover:-translate-y-0.5 hover:border-dental-blue; }
+  .day-chip b { @apply font-display text-2xl font-semibold; }
+  .day-chip[aria-pressed="true"] { @apply border-dental-blue bg-dental-blue text-white; }
+
+  .time-chip { @apply relative grid min-h-12 cursor-pointer place-items-center rounded-xl border-2 border-dental-blue/25 bg-white px-1 text-base font-bold text-ink transition hover:border-dental-blue has-checked:border-dental-blue has-checked:bg-dental-blue has-checked:text-white has-focus-visible:ring-4 has-focus-visible:ring-mint-bright has-disabled:cursor-not-allowed has-disabled:border-dashed has-disabled:text-ink-soft/50 has-disabled:hover:border-dental-blue/25; }
+  .time-chip input { @apply absolute inset-0 cursor-[inherit] opacity-0; }
+
+  .trivia-option { @apply min-h-12 rounded-xl border-2 border-dental-blue/25 px-4 py-2 text-left font-bold text-ink transition hover:border-dental-blue; }
+  .trivia-option.right { @apply border-mint-deep bg-mint-bright; }
+  .trivia-option.wrong { @apply opacity-50; }
+}
+
+@layer utilities {
+  /* Scroll reveals: only active when JavaScript runs */
+  .js [data-reveal] { opacity: 0; transition: opacity 0.8s ease, translate 0.8s cubic-bezier(0.2, 0.7, 0.2, 1), scale 0.8s cubic-bezier(0.2, 0.7, 0.2, 1); transition-delay: var(--d, 0ms); }
+  .js [data-reveal="up"] { translate: 0 40px; }
+  .js [data-reveal="left"] { translate: -50px 0; }
+  .js [data-reveal="right"] { translate: 50px 0; }
+  .js [data-reveal="pop"] { scale: 0.85; }
+  .js [data-reveal].is-visible { opacity: 1; translate: none; scale: none; }
+
+  /* Hero headline rises word by word */
+  .word { display: inline-block; overflow: hidden; vertical-align: bottom; padding-bottom: 0.14em; margin-bottom: -0.14em; }
+  .word > span { display: inline-block; animation: word-up 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both; animation-delay: var(--d, 0ms); }
+  @keyframes word-up { from { transform: translateY(115%); } }
+
+  /* The smile draws itself */
+  .smile-draw path { stroke-dasharray: 1; stroke-dashoffset: 0; animation: draw 1.6s 0.4s ease-out both; }
+  @keyframes draw { from { stroke-dashoffset: 1; } }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .js [data-reveal] { opacity: 1; translate: none; scale: none; }
+  }
+}
